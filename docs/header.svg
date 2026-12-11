@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hybrid Product Search: BM25 + embeddings + LLM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2a6b"/>
+      <stop offset="1" stop-color="#3b5bdb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.08">
+    <circle cx="1080" cy="60" r="140"/><circle cx="1080" cy="60" r="200"/><circle cx="120" cy="300" r="160"/>
+  </g>
+  <text x="80" y="120" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Hybrid Product Search</text>
+  <text x="82" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#dbe4ff">Keyword + semantic search for e-commerce, with an LLM on top</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">
+    <rect x="80" y="205" width="150" height="40" rx="20" fill="#0b7285"/><text x="155" y="231" text-anchor="middle" fill="#fff">BM25</text>
+    <text x="252" y="232" fill="#dbe4ff" font-size="22">+</text>
+    <rect x="276" y="205" width="190" height="40" rx="20" fill="#7048e8"/><text x="371" y="231" text-anchor="middle" fill="#fff">Embeddings</text>
+    <text x="488" y="232" fill="#dbe4ff" font-size="22">→</text>
+    <rect x="516" y="205" width="130" height="40" rx="20" fill="#ffffff"/><text x="581" y="231" text-anchor="middle" fill="#1b2a6b">RRF</text>
+    <text x="668" y="232" fill="#dbe4ff" font-size="22">→</text>
+    <rect x="696" y="205" width="200" height="40" rx="20" fill="#2b8a3e"/><text x="796" y="231" text-anchor="middle" fill="#fff">LLM rerank</text>
+  </g>
+</svg>

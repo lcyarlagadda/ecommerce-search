@@ -1,0 +1,29 @@
+[
+  {"query": "waterproof hiking boots", "type": "keyword", "relevant": {"p001": 3, "p005": 1, "p041": 1}},
+  {"query": "espresso machine", "type": "keyword", "relevant": {"p031": 3, "p030": 1}},
+  {"query": "yoga mat", "type": "keyword", "relevant": {"p050": 3, "p043": 1}},
+  {"query": "Voltix laptop", "type": "keyword", "relevant": {"p010": 3, "p011": 3, "p017": 1}},
+  {"query": "air fryer", "type": "keyword", "relevant": {"p033": 3}},
+
+  {"query": "couch", "type": "synonym", "relevant": {"p020": 3}},
+  {"query": "trainers for jogging", "type": "synonym", "relevant": {"p002": 3, "p005": 2}},
+  {"query": "earphones", "type": "synonym", "relevant": {"p013": 3, "p012": 2}},
+  {"query": "television", "type": "synonym", "relevant": {"p014": 3}},
+
+  {"query": "hikng bots", "type": "typo", "relevant": {"p001": 3, "p005": 1}},
+  {"query": "blendr for smoothies", "type": "typo", "relevant": {"p035": 3}},
+  {"query": "espreso", "type": "typo", "relevant": {"p031": 3, "p030": 1}},
+
+  {"query": "something to keep me warm when it is freezing outside", "type": "semantic", "relevant": {"p040": 3, "p053": 2, "p004": 1}},
+  {"query": "block out noise on a long flight", "type": "semantic", "relevant": {"p012": 3, "p013": 1}},
+  {"query": "work from home setup", "type": "semantic", "relevant": {"p022": 3, "p021": 3, "p010": 1}},
+  {"query": "gift for a toddler", "type": "semantic", "relevant": {"p080": 3, "p081": 1}},
+  {"query": "protect my skin at the beach", "type": "semantic", "relevant": {"p061": 3}},
+  {"query": "stuff for a weekend camping trip", "type": "semantic", "relevant": {"p052": 3, "p053": 3, "p019": 1, "p001": 1}},
+  {"query": "my old dog has sore joints", "type": "semantic", "relevant": {"p070": 3}},
+  {"query": "teach my kid to code", "type": "semantic", "relevant": {"p081": 3}},
+
+  {"query": "running shoes under $100", "type": "constraint", "relevant": {"p002": 3}},
+  {"query": "highly rated kitchen gadgets under 50 dollars", "type": "constraint", "relevant": {"p034": 3}},
+  {"query": "Sonora headphones in stock", "type": "constraint", "relevant": {"p012": 3, "p013": 2}}
+]
